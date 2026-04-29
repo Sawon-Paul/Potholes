@@ -1,0 +1,35 @@
+# Virtual environments
+venv/
+env/
+*.egg-info/
+__pycache__/
+*.pyc
+*.pyo
+
+# Model files (large files)
+*.pt
+*.onnx
+*.pth
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+*.egg
+dist/
+build/
+
+# Data and cache
+.cache/
+*.cache
+*.tmp
+
+# Runs directory (contains old training results)
+runs/
